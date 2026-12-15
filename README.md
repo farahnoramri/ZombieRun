@@ -16,16 +16,15 @@ The game challenges players to control a zombie running through an environment f
 
 - Unity
 - C#
-- 2D Game Development
-
+- 
 ## 🏆 Competition
 
 This project was developed for the **UMPSA × Huawei GameCenter Mobile App Competition 2026**, held on 17–18 October 2026.
 
 ## 📸 Game Screenshots
 
-![Main Menu](images/mainmenu.png)
-![Gameplay](images/gameplay.png)
+![Main Menu](images/mainmenu.jpg)
+![Gameplay](images/gameplay.jpg)
 
 ## 🚀 How to Play
 
@@ -35,9 +34,13 @@ This project was developed for the **UMPSA × Huawei GameCenter Mobile App Compe
 4. Survive as long as possible!
 
 ## 👥 Contributors
-- @farahnoramri
-- @24002061
-- @Nadhirah93
+
+| Name | GitHub Profile |
+|---|---|
+| Farah | [@farahnoramri](https://github.com/farahnoramri) |
+| Alya | [@24002061](https://github.com/24002061) |
+| Nadhirah | [@Nadhirah93](https://github.com/Nadhirah93) |
+  
 ## 📌 Project Status
 
 Developed as a competition project in October 2026.
