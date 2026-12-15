@@ -1,6 +1,6 @@
 # 🧟 Zombie Run
 
-**Zombie Run** is a 2D endless runner game developed as part of the **UMPSA × Huawei GameCenter Mobile App Competition 2026**, held from **17 October to 18 October 2026**.
+**Zombie Run** is a 2D endless runner game developed as part of the **UMPSA × Huawei GameCenter Mobile App Competition 2026**.
 
 The game challenges players to control a zombie running through an environment filled with obstacles. Players must avoid hazards, jump over barriers, and collect brains along the way to achieve the highest possible score.
 
@@ -19,7 +19,7 @@ The game challenges players to control a zombie running through an environment f
   
 ## 🏆 Competition
 
-This project was developed for the **UMPSA × Huawei GameCenter Mobile App Competition 2026**, held on 17–18 October 2026.
+This project was developed for the **UMPSA × Huawei GameCenter Mobile App Competition 2026**, held on 17 October – 1 November 2026.
 
 ## 📸 Game Screenshots
 
