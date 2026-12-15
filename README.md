@@ -16,7 +16,7 @@ The game challenges players to control a zombie running through an environment f
 
 - Unity
 - C#
-- 
+  
 ## 🏆 Competition
 
 This project was developed for the **UMPSA × Huawei GameCenter Mobile App Competition 2026**, held on 17–18 October 2026.
